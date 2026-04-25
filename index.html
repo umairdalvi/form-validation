@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Validation</title>
+
+    <link href="./assets/bootstrap-5.3.7/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <section class="form-section">
+      <div class="container form-container">
+        <form id="regForm">
+          <p class="title">Welcome<br /><span>sign up to continue</span></p>
+          <div class="input-wrapper">
+            <input type="text" class="inp" id="name" placeholder="Full Name" />
+            <p id="name-validation" class="error-box"></p>
+          </div>
+          <div class="input-wrapper">
+            <input type="email" class="inp" id="email" placeholder="Email" />
+            <p id="email-validation" class="error-box"></p>
+          </div>
+          <div class="input-wrapper">
+            <input type="password" class="inp" id="pass" placeholder="Password" />
+            <p id="pass-validation" class="error-box"></p>
+          </div>
+          <div class="input-wrapper">
+            <input type="password" class="inp" id="cpass" placeholder="Confirm Password" />
+            <p id="cpass-validation" class="error-box"></p>
+          </div>
+          <div class="input-wrapper">
+            <label for="course" class="form-label">Select Course: </label>
+            <select id="course" class="inp">
+              <option value="default" selected>Select a course</option>
+              <option value="fsd">Full Stack Development</option>
+              <option value="uiux">UI/UX</option>
+              <option value="androidDev">Android Development</option>
+              <option value="iosDev">iOS Development</option>
+              <option value="gameDev">Game Development</option>
+            </select>
+            <p id="course-validation" class="error-box"></p>
+          </div>
+          <button class="submit" id="submitBtn">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    <script src="main.js"></script>
+  </body>
+</html>
